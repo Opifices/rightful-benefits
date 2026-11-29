@@ -1,0 +1,9 @@
+# Civic interface — design rationale
+
+The current theme takes its direction from public-service interfaces, not AI SaaS dashboards. References: [USAGov Benefit Finder](https://www.usa.gov/benefit-finder), [USWDS theme colors](https://designsystem.digital.gov/design-tokens/color/theme-tokens/), [USWDS typography](https://designsystem.digital.gov/components/typography/), and [USWDS side navigation](https://designsystem.digital.gov/components/side-navigation/).
+
+The palette uses white, neutral gray, black text (#1b1b1b), primary blue (#005ea2), pale blue for information, and semantic colors for screening states. The stylesheet is replaced rather than layered over the earlier teal gradients. Typography uses locally available Public Sans or Source Sans Pro with Arial fallback; no font downloads or new third-party dependencies. Navigation uses a plain list with an active-section rule; comparison content uses dividers, not decorative cards. Buttons have small corner radii and native forms use clear borders. The page title describes the household's task; the service is explicitly independent and does not use official government insignia. The underlying rule pack and hybrid inference logic are unchanged.
+
+This is an adaptation of USWDS principles, not an official implementation, certification or endorsement. The current public sites with the name Rightful could not be established as the identity of this project. No external branding was copied.
+
+Verification: 8 previous UI checks, 14 polish checks, additional checks of six screens at five widths (320–1360px), and foreground contrast of 25 representative visible elements (at least 4.5:1). These checks are not a full WCAG audit. See `validation.md` and `tools/test-civic-ui.py`. Live AI, secure-origin storage and the production build remain unverified.

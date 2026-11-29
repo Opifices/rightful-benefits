@@ -1,0 +1,12 @@
+rules_version = '2';
+// Public immutable packs. Only trusted Admin SDK / IAM deployment can publish.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /rulePacks/{packId}/versions/{version} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /sources/{sourceId} { allow read, write: if false; }
+    match /{document=**} { allow read, write: if false; }
+  }
+}

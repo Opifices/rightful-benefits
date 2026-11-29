@@ -1,0 +1,30 @@
+{
+  "parameters": {
+    "diff_model": {
+      "defaultValue": {
+        "value": "gemini-3.5-flash-lite"
+      },
+      "description": "Cloud model for P-06 rule.diff"
+    },
+    "news_model": {
+      "defaultValue": {
+        "value": "gemini-3.5-flash-lite"
+      },
+      "description": "Reserved for disabled live news; not used by v3.1 UI."
+    },
+    "news_enabled": {
+      "defaultValue": {
+        "value": "false"
+      },
+      "valueType": "BOOLEAN",
+      "description": "Reserved; ignored by the v3.1 client. News remains disabled regardless of this value."
+    },
+    "prompt_versions": {
+      "defaultValue": {
+        "value": "{}"
+      },
+      "valueType": "JSON",
+      "description": "Pins prompt versions, e.g. {\"P-03\":\"1.0.0\"}"
+    }
+  }
+}

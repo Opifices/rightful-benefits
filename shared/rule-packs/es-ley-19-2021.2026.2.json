@@ -1,0 +1,1361 @@
+{
+  "schemaVersion": 1,
+  "packId": "es-ley-19-2021",
+  "version": "2026.2",
+  "jurisdiction": "Spain (screening pilot: Madrid)",
+  "publishedAt": "2026-11-28",
+  "reviewedBy": "Prototype engineering review; independent legal review pending",
+  "sources": [
+    {
+      "id": "boe-ley-19-2021",
+      "title": "Ley 19/2021, de 20 de diciembre, por la que se establece el ingreso mínimo vital (consolidated text)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007&p=20261003&tn=0",
+      "consolidatedAsOf": "2026-10-03",
+      "retrievedAt": "2026-11-28"
+    },
+    {
+      "id": "moncloa-imv-2026",
+      "title": "La Moncloa: 2026 revaluation of the ingreso mínimo vital (+11.4%)",
+      "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/2026/20260203-referencia-rueda-de-prensa-ministros.aspx",
+      "consolidatedAsOf": "2026",
+      "retrievedAt": "2026-11-21"
+    }
+  ],
+  "parameters": {
+    "guaranteedIncomeIndividualMonthly": 733.6,
+    "singleParentSupplementRate": 0.22,
+    "incomeMarginMonthly": 10,
+    "netAssetsMultiplier": 3,
+    "assetTestMultiplier": 6,
+    "annexIVIncomeMultiplier": 3,
+    "capiIncomeMultiplier": 3,
+    "capiNetAssetsFactor": 1.5,
+    "disabilitySupplementRate": 0.22
+  },
+  "parameterSources": {
+    "guaranteedIncomeIndividualMonthly": {
+      "sourceId": "moncloa-imv-2026",
+      "article": "art. 13.2.a",
+      "summary": "2026 guaranteed income for an individual beneficiary: €733.60 a month (100% of the annual non-contributory pension divided by 12)."
+    },
+    "singleParentSupplementRate": {
+      "sourceId": "boe-ley-19-2021",
+      "article": "art. 13.2.c",
+      "summary": "Single-parent supplement of 22% of the individual amount, added to the household amount.",
+      "quote": "se sumará un complemento de monoparentalidad equivalente a un 22 por ciento de la cuantía establecida en la letra a)"
+    },
+    "disabilitySupplementRate": {
+      "sourceId": "boe-ley-19-2021",
+      "article": "art. 13.2(a),(d)",
+      "summary": "22% disability supplement when the applicable recognised disability is at least 65%."
+    }
+  },
+  "scales": {
+    "annexI": {
+      "others": 2.2,
+      "rows": [
+        {
+          "adults": 1,
+          "minors": 0,
+          "coefficient": 1.0
+        },
+        {
+          "adults": 1,
+          "minors": 1,
+          "coefficient": 1.3
+        },
+        {
+          "adults": 1,
+          "minors": 2,
+          "coefficient": 1.6
+        },
+        {
+          "adults": 1,
+          "minors": 3,
+          "coefficient": 1.9
+        },
+        {
+          "adults": 1,
+          "minors": 4,
+          "orMore": true,
+          "coefficient": 2.2
+        },
+        {
+          "adults": 2,
+          "minors": 0,
+          "coefficient": 1.3
+        },
+        {
+          "adults": 2,
+          "minors": 1,
+          "coefficient": 1.6
+        },
+        {
+          "adults": 2,
+          "minors": 2,
+          "coefficient": 1.9
+        },
+        {
+          "adults": 2,
+          "minors": 3,
+          "orMore": true,
+          "coefficient": 2.2
+        },
+        {
+          "adults": 3,
+          "minors": 0,
+          "coefficient": 1.6
+        },
+        {
+          "adults": 3,
+          "minors": 1,
+          "coefficient": 1.9
+        },
+        {
+          "adults": 3,
+          "minors": 2,
+          "orMore": true,
+          "coefficient": 2.2
+        },
+        {
+          "adults": 4,
+          "minors": 0,
+          "coefficient": 1.9
+        },
+        {
+          "adults": 4,
+          "minors": 1,
+          "coefficient": 2.2
+        }
+      ]
+    },
+    "annexII": {
+      "others": 2.6,
+      "rows": [
+        {
+          "adults": 1,
+          "minors": 0,
+          "coefficient": 1.0
+        },
+        {
+          "adults": 1,
+          "minors": 1,
+          "coefficient": 1.4
+        },
+        {
+          "adults": 1,
+          "minors": 2,
+          "coefficient": 1.8
+        },
+        {
+          "adults": 1,
+          "minors": 3,
+          "coefficient": 2.2
+        },
+        {
+          "adults": 1,
+          "minors": 4,
+          "orMore": true,
+          "coefficient": 2.6
+        },
+        {
+          "adults": 2,
+          "minors": 0,
+          "coefficient": 1.4
+        },
+        {
+          "adults": 2,
+          "minors": 1,
+          "coefficient": 1.8
+        },
+        {
+          "adults": 2,
+          "minors": 2,
+          "coefficient": 2.2
+        },
+        {
+          "adults": 2,
+          "minors": 3,
+          "orMore": true,
+          "coefficient": 2.6
+        },
+        {
+          "adults": 3,
+          "minors": 0,
+          "coefficient": 1.8
+        },
+        {
+          "adults": 3,
+          "minors": 1,
+          "coefficient": 2.2
+        },
+        {
+          "adults": 3,
+          "minors": 2,
+          "orMore": true,
+          "coefficient": 2.6
+        },
+        {
+          "adults": 4,
+          "minors": 0,
+          "coefficient": 2.2
+        },
+        {
+          "adults": 4,
+          "minors": 1,
+          "coefficient": 2.6
+        }
+      ]
+    }
+  },
+  "requirements": [
+    {
+      "id": "common.age",
+      "title": "Minimum age of the applicant",
+      "plain": "The applicant must be 23 or older, or an adult raising children, unless a legal exception applies.",
+      "rule": {
+        "or": [
+          {
+            ">=": [
+              {
+                "var": "applicant.age"
+              },
+              23
+            ]
+          },
+          {
+            "and": [
+              {
+                ">=": [
+                  {
+                    "var": "applicant.age"
+                  },
+                  18
+                ]
+              },
+              {
+                ">": [
+                  {
+                    "var": "household.minors"
+                  },
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "==": [
+              {
+                "var": "exceptions.age"
+              },
+              true
+            ]
+          }
+        ]
+      },
+      "passage": {
+        "sourceId": "boe-ley-19-2021",
+        "article": "art. 5.2",
+        "summary": "Applicants must be at least 23. Within a household unit, an adult (or emancipated minor) with children or minors in foster care or pre-adoptive custody may apply, as may absolute orphans living alone together."
+      },
+      "exception": {
+        "fact": "exceptions.age",
+        "text": "People under 23 can still be the applicant if they are: women victims of gender violence, or victims of trafficking or sexual exploitation (adult or emancipated minor); people who were under public child protection in the three years before turning 18; people released from prison after more than six months (adult)."
+      },
+      "evidence": [
+        {
+          "id": "identity",
+          "fact": "applicant.age",
+          "label": "Identity document (DNI, NIE or passport)",
+          "accepts": [
+            "id_document"
+          ],
+          "period": "ANY"
+        }
+      ]
+    },
+    {
+      "id": "common.residence",
+      "title": "One year of legal residence in Spain",
+      "plain": "The applicant must have lived legally and continuously in Spain for at least the year before applying, unless an exception applies.",
+      "rule": {
+        "or": [
+          {
+            ">=": [
+              {
+                "var": "applicant.residenceYears"
+              },
+              1
+            ]
+          },
+          {
+            "==": [
+              {
+                "var": "exceptions.residence"
+              },
+              true
+            ]
+          }
+        ]
+      },
+      "passage": {
+        "sourceId": "boe-ley-19-2021",
+        "article": "art. 10.1.a",
+        "summary": "Legal and effective residence in Spain, continuous and uninterrupted for at least the year before the application. Stays abroad under 90 days a year, or for justified illness, do not break residence."
+      },
+      "exception": {
+        "fact": "exceptions.residence",
+        "text": "The one-year rule does not apply to: minors added to the unit by birth, adoption, family reunification of children, or foster care; victims of trafficking or sexual exploitation; women victims of gender violence."
+      },
+      "evidence": [
+        {
+          "id": "residence",
+          "fact": "applicant.residenceYears",
+          "label": "Municipal registration certificate (padrón) with registration history, or residence certificate",
+          "accepts": [
+            "padron_certificate",
+            "residence_certificate"
+          ],
+          "period": "ANY"
+        }
+      ]
+    },
+    {
+      "id": "common.independence",
+      "title": "Two years living independently (applicants under 30 living alone)",
+      "plain": "An applicant under 30 who lives alone must have lived independently for two years, with at least 12 months registered with Social Security, unless an exception applies.",
+      "appliesWhen": {
+        "and": [
+          {
+            "<": [
+              {
+                "var": "applicant.age"
+              },
+              30
+            ]
+          },
+          {
+            "==": [
+              {
+                "var": "derived.householdSize"
+              },
+              1
+            ]
+          }
+        ]
+      },
+      "rule": {
+        "or": [
+          {
+            "and": [
+              {
+                ">=": [
+                  {
+                    "var": "applicant.independentYears"
+                  },
+                  2
+                ]
+              },
+              {
+                ">=": [
+                  {
+                    "var": "applicant.socialSecurityMonths"
+                  },
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "==": [
+              {
+                "var": "exceptions.independence"
+              },
+              true
+            ]
+          }
+        ]
+      },
+      "passage": {
+        "sourceId": "boe-ley-19-2021",
+        "article": "art. 10.2",
+        "summary": "People under 30 applying alone must prove two years of independent living in Spain, with at least 12 months, continuous or not, registered in a Social Security regime."
+      },
+      "exception": {
+        "fact": "exceptions.independence",
+        "text": "Exempt: people aged 18 to 22 coming from child protection centres; people whose cohabitation ended because the parent, guardian or carer died; women victims of gender violence who left home; homeless people; people who started separation or divorce proceedings; victims of trafficking or sexual exploitation; people released from prison after more than six months."
+      },
+      "evidence": [
+        {
+          "id": "independence",
+          "fact": "applicant.independentYears",
+          "label": "Municipal registration history (padrón) showing a separate address, and Social Security employment history (vida laboral)",
+          "accepts": [
+            "padron_certificate"
+          ],
+          "period": "ANY"
+        }
+      ]
+    },
+    {
+      "id": "common.unitDuration",
+      "title": "Household unit formed at least six months ago",
+      "plain": "A household of more than one person must have lived together for at least six months, unless an exception applies.",
+      "appliesWhen": {
+        ">": [
+          {
+            "var": "derived.householdSize"
+          },
+          1
+        ]
+      },
+      "rule": {
+        "or": [
+          {
+            ">=": [
+              {
+                "var": "household.unitMonths"
+              },
+              6
+            ]
+          },
+          {
+            "==": [
+              {
+                "var": "exceptions.unitDuration"
+              },
+              true
+            ]
+          }
+        ]
+      },
+      "passage": {
+        "sourceId": "boe-ley-19-2021",
+        "article": "art. 10.3",
+        "summary": "The household unit must have existed continuously for at least six months before the application."
+      },
+      "exception": {
+        "fact": "exceptions.unitDuration",
+        "text": "Exceptions: birth, adoption, pre-adoptive custody or foster care of minors; family reunification of minor children; women victims of gender violence; victims of trafficking or sexual exploitation; other cases set by regulation."
+      },
+      "evidence": [
+        {
+          "id": "unit",
+          "fact": "household.unitMonths",
+          "label": "Municipal registration certificate (padrón) listing everyone at the address and since when",
+          "accepts": [
+            "padron_certificate"
+          ],
+          "period": "ANY"
+        }
+      ]
+    },
+    {
+      "id": "common.noCompanyAdministrator",
+      "title": "No one administers an active company",
+      "plain": "No member of the household may be the legal administrator of a company that is still trading.",
+      "rule": {
+        "==": [
+          {
+            "var": "household.companyAdministrator"
+          },
+          false
+        ]
+      },
+      "passage": {
+        "sourceId": "boe-ley-19-2021",
+        "article": "art. 11.3",
+        "summary": "The requirement is not met if a member of the unit is the legal administrator (administrador de derecho) of a trading company that has not ceased activity."
+      },
+      "evidence": []
+    },
+    {
+      "id": "imv.income.priorYear",
+      "title": "Last year's income below the guaranteed income",
+      "plain": "Compare the independently calculated annual countable income against the annual equivalent of the monthly threshold.",
+      "rule": {
+        "<=": [
+          {
+            "cents": [
+              {
+                "var": "income.priorYearAnnual"
+              }
+            ]
+          },
+          {
+            "*": [
+              {
+                "cents": [
+                  {
+                    "-": [
+                      {
+                        "var": "derived.guaranteedHouseholdMonthly"
+                      },
+                      {
+                        "var": "params.incomeMarginMonthly"
+                      }
+                    ]
+                  }
+                ]
+              },
+              12
+            ]
+          }
+        ]
+      },
+      "passage": {
+        "sourceId": "boe-ley-19-2021",
+        "article": "art. 11.2",
+        "summary": "Uses the monthly average of the computable annual income of the previous calendar year, which must be at least €10 below the guaranteed income that applies to the household."
+      },
+      "evidence": [
+        {
+          "id": "income-prior-year",
+          "fact": "income.priorYearAnnual",
+          "label": "Household income for the previous calendar year: tax return or income certificate (Social Security also checks it with the tax agency)",
+          "accepts": [
+            "tax_return",
+            "income_certificate",
+            "payslip",
+            "pension_statement"
+          ],
+          "period": "PRIOR_CALENDAR_YEAR"
+        }
+      ]
+    },
+    {
+      "id": "imv.assets.net",
+      "title": "Net assets below the limit",
+      "plain": "Use independently calculated statutory assets for the preceding exercise; ordinary savings and debts are not a substitute.",
+      "rule": {
+        "<": [
+          {
+            "cents": [
+              {
+                "var": "assets.priorYearNet"
+              }
+            ]
+          },
+          {
+            "cents": [
+              {
+                "*": [
+                  {
+                    "var": "params.netAssetsMultiplier"
+                  },
+                  {
+                    "var": "derived.guaranteedIndividualAnnual"
+                  },
+                  {
+                    "var": "derived.annexII"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "passage": {
+        "sourceId": "boe-ley-19-2021",
+        "article": "art. 11.3 and annex II",
+        "summary": "Use independently calculated statutory assets for the preceding exercise; ordinary savings and debts are not a substitute."
+      },
+      "evidence": [
+        {
+          "id": "assets-statement",
+          "fact": "assets.priorYearNet",
+          "label": "Bank statements or certificates of savings and property, excluding the home",
+          "accepts": [
+            "bank_statement"
+          ],
+          "period": "PRIOR_CALENDAR_YEAR"
+        }
+      ]
+    },
+    {
+      "id": "imv.assets.test",
+      "title": "Asset test (annex III)",
+      "plain": "Use independently calculated statutory assets for the preceding exercise; ordinary savings and debts are not a substitute.",
+      "rule": {
+        "<=": [
+          {
+            "cents": [
+              {
+                "var": "assets.priorYearNonCorporate"
+              }
+            ]
+          },
+          {
+            "cents": [
+              {
+                "*": [
+                  {
+                    "var": "params.assetTestMultiplier"
+                  },
+                  {
+                    "var": "derived.guaranteedIndividualAnnual"
+                  },
+                  {
+                    "var": "derived.annexII"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "passage": {
+        "sourceId": "boe-ley-19-2021",
+        "article": "art. 11.3 and annex III",
+        "summary": "Use independently calculated statutory assets for the preceding exercise; ordinary savings and debts are not a substitute.",
+        "quote": "El límite de test de activos para un adulto será de 6 veces la renta garantizada, con una escala de incrementos igual a la del anexo II"
+      },
+      "evidence": [
+        {
+          "id": "assets-statement",
+          "fact": "assets.priorYearNonCorporate",
+          "label": "Bank statements or certificates of savings and property, excluding the home",
+          "accepts": [
+            "bank_statement"
+          ],
+          "period": "PRIOR_CALENDAR_YEAR"
+        }
+      ]
+    },
+    {
+      "id": "imv.window.currentYear",
+      "title": "Applied between 1 April and 31 December",
+      "plain": "The route for a situation that worsened this year can be used from 1 April to 31 December.",
+      "rule": {
+        ">=": [
+          {
+            "var": "derived.applicationMonth"
+          },
+          4
+        ]
+      },
+      "passage": {
+        "sourceId": "boe-ley-19-2021",
+        "article": "art. 11.5",
+        "summary": "If the income requirement is not met for the previous year, an application can be made from 1 April to 31 December of the current year."
+      },
+      "evidence": []
+    },
+    {
+      "id": "imv.income.currentYear",
+      "title": "This year's income below the guaranteed income",
+      "plain": "The proportional legally countable monthly income must be independently assessed; Article 11.5 may exclude qualifying expired benefits.",
+      "rule": {
+        "<=": [
+          {
+            "cents": [
+              {
+                "var": "income.currentYearMonthlyAverage"
+              }
+            ]
+          },
+          {
+            "cents": [
+              {
+                "-": [
+                  {
+                    "var": "derived.guaranteedHouseholdMonthly"
+                  },
+                  {
+                    "var": "params.incomeMarginMonthly"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "passage": {
+        "sourceId": "boe-ley-19-2021",
+        "article": "art. 11.5",
+        "summary": "The income requirement is checked on the proportional part of the current year's income, using Social Security data or a sworn statement."
+      },
+      "evidence": [
+        {
+          "id": "income-current-year",
+          "fact": "income.currentYearMonthlyAverage",
+          "label": "Income received this year: payslips or pension statements since January, or a sworn statement",
+          "accepts": [
+            "payslip",
+            "pension_statement",
+            "sworn_statement"
+          ],
+          "period": "CURRENT_YEAR_TO_DATE"
+        }
+      ]
+    },
+    {
+      "id": "imv.annexIV.income",
+      "title": "Last year's income within the annex IV limit",
+      "plain": "On this route, last year's income must not exceed three times the yearly guaranteed income for one adult, scaled for the household (annex I).",
+      "rule": {
+        "<=": [
+          {
+            "cents": [
+              {
+                "var": "income.priorYearAnnual"
+              }
+            ]
+          },
+          {
+            "cents": [
+              {
+                "*": [
+                  {
+                    "var": "params.annexIVIncomeMultiplier"
+                  },
+                  {
+                    "var": "derived.guaranteedIndividualAnnual"
+                  },
+                  {
+                    "var": "derived.annexI"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "passage": {
+        "sourceId": "boe-ley-19-2021",
+        "article": "art. 11.5 and annex IV",
+        "summary": "The previous year's income must not exceed 300% of the guaranteed income for an adult living alone, with the annex I scale.",
+        "quote": "300 % de la renta garantizada correspondiente a un adulto solo, con la escala de incremento que corresponda del anexo I"
+      },
+      "evidence": [
+        {
+          "id": "income-prior-year",
+          "fact": "income.priorYearAnnual",
+          "label": "Household income for the previous calendar year: tax return or income certificate (Social Security also checks it with the tax agency)",
+          "accepts": [
+            "tax_return",
+            "income_certificate",
+            "payslip",
+            "pension_statement"
+          ],
+          "period": "PRIOR_CALENDAR_YEAR"
+        }
+      ]
+    },
+    {
+      "id": "capi.minors",
+      "title": "Children under 18 in the household",
+      "plain": "The child supplement is for households with at least one child under 18.",
+      "rule": {
+        ">": [
+          {
+            "var": "household.minors"
+          },
+          0
+        ]
+      },
+      "passage": {
+        "sourceId": "boe-ley-19-2021",
+        "article": "art. 11.6",
+        "summary": "The child support supplement (CAPI) is for household units that include minors."
+      },
+      "evidence": []
+    },
+    {
+      "id": "capi.income",
+      "title": "Last year's income below 300% of the guaranteed income",
+      "plain": "Last year's household income must be below three times the yearly guaranteed income for one adult, scaled for the household (annex I).",
+      "rule": {
+        "<": [
+          {
+            "cents": [
+              {
+                "var": "income.priorYearAnnual"
+              }
+            ]
+          },
+          {
+            "cents": [
+              {
+                "*": [
+                  {
+                    "var": "params.capiIncomeMultiplier"
+                  },
+                  {
+                    "var": "derived.guaranteedIndividualAnnual"
+                  },
+                  {
+                    "var": "derived.annexI"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "passage": {
+        "sourceId": "boe-ley-19-2021",
+        "article": "art. 11.6",
+        "summary": "Income of the year immediately before the application must be below 300% of the annex I thresholds."
+      },
+      "evidence": [
+        {
+          "id": "income-prior-year",
+          "fact": "income.priorYearAnnual",
+          "label": "Household income for the previous calendar year: tax return or income certificate (Social Security also checks it with the tax agency)",
+          "accepts": [
+            "tax_return",
+            "income_certificate",
+            "payslip",
+            "pension_statement"
+          ],
+          "period": "PRIOR_CALENDAR_YEAR"
+        }
+      ]
+    },
+    {
+      "id": "capi.assets.net",
+      "title": "Net assets below 150% of the limit",
+      "plain": "Use independently calculated statutory assets for the preceding exercise; ordinary savings and debts are not a substitute.",
+      "rule": {
+        "<": [
+          {
+            "cents": [
+              {
+                "var": "assets.priorYearNet"
+              }
+            ]
+          },
+          {
+            "cents": [
+              {
+                "*": [
+                  {
+                    "var": "params.capiNetAssetsFactor"
+                  },
+                  {
+                    "*": [
+                      {
+                        "var": "params.netAssetsMultiplier"
+                      },
+                      {
+                        "var": "derived.guaranteedIndividualAnnual"
+                      },
+                      {
+                        "var": "derived.annexII"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "passage": {
+        "sourceId": "boe-ley-19-2021",
+        "article": "art. 11.6",
+        "summary": "Use independently calculated statutory assets for the preceding exercise; ordinary savings and debts are not a substitute."
+      },
+      "evidence": [
+        {
+          "id": "assets-statement",
+          "fact": "assets.priorYearNet",
+          "label": "Bank statements or certificates of savings and property, excluding the home",
+          "accepts": [
+            "bank_statement"
+          ],
+          "period": "PRIOR_CALENDAR_YEAR"
+        }
+      ]
+    },
+    {
+      "id": "common.unitReviewed",
+      "title": "Legal household status reviewed",
+      "plain": "Complex household and individual-beneficiary status requires human review.",
+      "rule": {
+        "===": [
+          {
+            "var": "household.legalUnitConfirmed"
+          },
+          true
+        ]
+      },
+      "passage": {
+        "sourceId": "boe-ley-19-2021",
+        "article": "arts. 4–9",
+        "summary": "Complex household and individual-beneficiary status requires human review."
+      },
+      "evidence": []
+    },
+    {
+      "id": "common.allResidence",
+      "title": "Residence of all members reviewed",
+      "plain": "Legal and effective residence must be checked for all members, including exceptions.",
+      "rule": {
+        "===": [
+          {
+            "var": "household.residenceConfirmed"
+          },
+          true
+        ]
+      },
+      "passage": {
+        "sourceId": "boe-ley-19-2021",
+        "article": "art. 10.1(a)",
+        "summary": "Legal and effective residence must be checked for all members, including exceptions."
+      },
+      "evidence": []
+    },
+    {
+      "id": "common.individualStatus",
+      "title": "Individual beneficiary status reviewed",
+      "plain": "Review individual beneficiary status and marital or partnership exceptions.",
+      "rule": {
+        "===": [
+          {
+            "var": "applicant.individualStatusConfirmed"
+          },
+          true
+        ]
+      },
+      "passage": {
+        "sourceId": "boe-ley-19-2021",
+        "article": "art. 4.1(b)",
+        "summary": "Review individual beneficiary status and marital or partnership exceptions."
+      },
+      "evidence": [],
+      "appliesWhen": {
+        "==": [
+          {
+            "var": "derived.householdSize"
+          },
+          1
+        ]
+      }
+    },
+    {
+      "id": "common.independenceOlder",
+      "title": "Individual residence history (over 30)",
+      "plain": "Check separate residence in Spain for the preceding year, or an applicable exception.",
+      "rule": {
+        "or": [
+          {
+            ">=": [
+              {
+                "var": "applicant.independentYears"
+              },
+              1
+            ]
+          },
+          {
+            "===": [
+              {
+                "var": "exceptions.independence"
+              },
+              true
+            ]
+          }
+        ]
+      },
+      "passage": {
+        "sourceId": "boe-ley-19-2021",
+        "article": "art. 10.2",
+        "summary": "Check separate residence in Spain for the preceding year, or an applicable exception."
+      },
+      "evidence": [
+        {
+          "id": "residence-history-older",
+          "fact": "applicant.independentYears",
+          "label": "Municipal registration history showing a separate address in Spain for the preceding year",
+          "accepts": [
+            "padron_certificate",
+            "residence_certificate"
+          ],
+          "period": "ANY"
+        }
+      ],
+      "appliesWhen": {
+        "and": [
+          {
+            ">": [
+              {
+                "var": "applicant.age"
+              },
+              30
+            ]
+          },
+          {
+            "==": [
+              {
+                "var": "derived.householdSize"
+              },
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "common.independence30",
+      "title": "Individual aged exactly 30: review",
+      "plain": "The statutory wording distinguishes under and over 30; confirm the applicable interpretation with INSS.",
+      "rule": {
+        "===": [
+          {
+            "var": "applicant.individualStatusConfirmed"
+          },
+          true
+        ]
+      },
+      "passage": {
+        "sourceId": "boe-ley-19-2021",
+        "article": "art. 10.2",
+        "summary": "The statutory wording distinguishes under and over 30; confirm the applicable interpretation with INSS."
+      },
+      "evidence": [],
+      "appliesWhen": {
+        "and": [
+          {
+            "===": [
+              {
+                "var": "applicant.age"
+              },
+              30
+            ]
+          },
+          {
+            "==": [
+              {
+                "var": "derived.householdSize"
+              },
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "imv.worsened.confirmed",
+      "title": "Current-year vulnerability confirmed",
+      "plain": "Confirm vulnerability arose this year; current-year income must be independently assessed.",
+      "rule": {
+        "===": [
+          {
+            "var": "income.worsenedThisYear"
+          },
+          true
+        ]
+      },
+      "passage": {
+        "sourceId": "boe-ley-19-2021",
+        "article": "art. 11.5",
+        "summary": "Confirm vulnerability arose this year; current-year income must be independently assessed."
+      },
+      "evidence": []
+    },
+    {
+      "id": "imv.worsened.adjusted",
+      "title": "Current-year income review",
+      "plain": "Check the proportional countable income and treatment of qualifying expired benefits. Subsequent regularisation can require repayment.",
+      "rule": {
+        "===": [
+          {
+            "var": "income.currentYearAdjustedConfirmed"
+          },
+          true
+        ]
+      },
+      "passage": {
+        "sourceId": "boe-ley-19-2021",
+        "article": "art. 11.5",
+        "summary": "Check the proportional countable income and treatment of qualifying expired benefits. Subsequent regularisation can require repayment."
+      },
+      "evidence": []
+    },
+    {
+      "id": "imv.annexIV.assets",
+      "title": "Prior-year Annex IV net assets",
+      "plain": "Prior-year statutory net assets cannot exceed the Annex IV ceiling.",
+      "rule": {
+        "<=": [
+          {
+            "cents": [
+              {
+                "var": "assets.priorYearNet"
+              }
+            ]
+          },
+          {
+            "cents": [
+              {
+                "*": [
+                  {
+                    "var": "params.netAssetsMultiplier"
+                  },
+                  {
+                    "var": "derived.guaranteedIndividualAnnual"
+                  },
+                  {
+                    "var": "derived.annexII"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "passage": {
+        "sourceId": "boe-ley-19-2021",
+        "article": "Annex IV",
+        "summary": "Prior-year statutory net assets cannot exceed the Annex IV ceiling."
+      },
+      "evidence": [
+        {
+          "id": "prior-year-net-assets-annex-iv",
+          "fact": "assets.priorYearNet",
+          "label": "Prior-year statutory net asset records for Annex IV",
+          "accepts": [
+            "bank_statement",
+            "tax_return",
+            "other"
+          ],
+          "period": "PRIOR_CALENDAR_YEAR"
+        }
+      ]
+    },
+    {
+      "id": "imv.worsened.priorFailure",
+      "title": "Prior-year vulnerability requirement not met",
+      "plain": "The ordinary economic requirement must not have been met in the preceding exercise.",
+      "rule": {
+        "!": [
+          {
+            "and": [
+              {
+                "<=": [
+                  {
+                    "cents": [
+                      {
+                        "var": "income.priorYearAnnual"
+                      }
+                    ]
+                  },
+                  {
+                    "*": [
+                      {
+                        "cents": [
+                          {
+                            "-": [
+                              {
+                                "var": "derived.guaranteedHouseholdMonthly"
+                              },
+                              {
+                                "var": "params.incomeMarginMonthly"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      12
+                    ]
+                  }
+                ]
+              },
+              {
+                "<": [
+                  {
+                    "cents": [
+                      {
+                        "var": "assets.priorYearNet"
+                      }
+                    ]
+                  },
+                  {
+                    "cents": [
+                      {
+                        "*": [
+                          {
+                            "var": "params.netAssetsMultiplier"
+                          },
+                          {
+                            "var": "derived.guaranteedIndividualAnnual"
+                          },
+                          {
+                            "var": "derived.annexII"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "<=": [
+                  {
+                    "cents": [
+                      {
+                        "var": "assets.priorYearNonCorporate"
+                      }
+                    ]
+                  },
+                  {
+                    "cents": [
+                      {
+                        "*": [
+                          {
+                            "var": "params.assetTestMultiplier"
+                          },
+                          {
+                            "var": "derived.guaranteedIndividualAnnual"
+                          },
+                          {
+                            "var": "derived.annexII"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "passage": {
+        "sourceId": "boe-ley-19-2021",
+        "article": "art. 11.5",
+        "summary": "The ordinary economic requirement must not have been met in the preceding exercise."
+      },
+      "evidence": []
+    },
+    {
+      "id": "imv.singleParentReviewed",
+      "title": "Single-parent classification reviewed",
+      "plain": "Confirm the legal classification before computing the guaranteed-income threshold, including any special cases.",
+      "rule": {
+        "===": [
+          {
+            "var": "household.singleParentConfirmed"
+          },
+          true
+        ]
+      },
+      "appliesWhen": {
+        ">": [
+          {
+            "var": "household.minors"
+          },
+          0
+        ]
+      },
+      "passage": {
+        "sourceId": "boe-ley-19-2021",
+        "article": "art. 13.2(c)",
+        "summary": "The single-parent supplement has a statutory definition and special cases."
+      },
+      "evidence": []
+    }
+  ],
+  "programs": [
+    {
+      "id": "imv",
+      "name": "Minimum Living Income",
+      "officialName": "Ingreso Mínimo Vital (IMV)",
+      "office": "Instituto Nacional de la Seguridad Social (INSS): apply online at sede.seg-social.gob.es or by appointment at a CAISS office",
+      "common": [
+        "common.age",
+        "common.residence",
+        "common.independence",
+        "common.unitDuration",
+        "common.noCompanyAdministrator",
+        "common.unitReviewed",
+        "common.allResidence",
+        "common.individualStatus",
+        "common.independenceOlder",
+        "common.independence30"
+      ],
+      "routes": [
+        {
+          "id": "imv.general",
+          "title": "General route: last year's income",
+          "passage": {
+            "sourceId": "boe-ley-19-2021",
+            "article": "art. 11.2",
+            "summary": "Income and assets of the previous calendar year."
+          },
+          "requirements": [
+            "imv.income.priorYear",
+            "imv.assets.net",
+            "imv.assets.test",
+            "imv.singleParentReviewed"
+          ]
+        },
+        {
+          "id": "imv.worsened",
+          "title": "Situation worsened this year",
+          "passage": {
+            "sourceId": "boe-ley-19-2021",
+            "article": "art. 11.5",
+            "summary": "From 1 April to 31 December, using this year's income, if last year stayed within annex IV."
+          },
+          "requirements": [
+            "imv.window.currentYear",
+            "imv.income.currentYear",
+            "imv.annexIV.income",
+            "imv.assets.test",
+            "imv.annexIV.assets",
+            "imv.worsened.priorFailure",
+            "imv.worsened.confirmed",
+            "imv.worsened.adjusted",
+            "imv.singleParentReviewed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "capi",
+      "name": "Child Support Supplement",
+      "officialName": "Complemento de Ayuda para la Infancia (CAPI)",
+      "office": "Instituto Nacional de la Seguridad Social (INSS): apply online at sede.seg-social.gob.es or by appointment at a CAISS office",
+      "common": [
+        "common.age",
+        "common.residence",
+        "common.independence",
+        "common.unitDuration",
+        "common.noCompanyAdministrator",
+        "common.unitReviewed",
+        "common.allResidence",
+        "common.individualStatus",
+        "common.independenceOlder",
+        "common.independence30"
+      ],
+      "routes": [
+        {
+          "id": "capi.standard",
+          "title": "Households with children",
+          "passage": {
+            "sourceId": "boe-ley-19-2021",
+            "article": "art. 11.6",
+            "summary": "Income of the previous year and assets, with thresholds above the IMV ones."
+          },
+          "requirements": [
+            "capi.minors",
+            "capi.income",
+            "capi.assets.net",
+            "imv.assets.test"
+          ]
+        }
+      ]
+    }
+  ],
+  "interpretationNotes": [
+    "Annex III and annex II limits are applied to the yearly guaranteed income (monthly amount x 12); the annex text says 'renta garantizada' without a period. To confirm with the INSS.",
+    "Article 20 statutory net and non-corporate asset values require independent calculation; they are not derived from savings and debts.",
+    "The CAPI and annex IV income limits use the application year's guaranteed income.",
+    "Benefit amounts are out of scope: the pack screens eligibility only.",
+    "Engineering screening only: explicit review gates for household status, residence, single-parent classification and adjusted income. Prior-year asset totals are entered independently under Article 20; no inference from ordinary account balances. Independent legal validation pending. Article 11.5 uses current-year income and preceding-year Annex IV limits; no separate current-year asset threshold is asserted."
+  ],
+  "effectiveFrom": "2026-01-01",
+  "effectiveThrough": "2026-12-31"
+}
